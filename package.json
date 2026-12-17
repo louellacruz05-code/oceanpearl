@@ -1,0 +1,19 @@
+{
+  "name": "oceanpearl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check training.js && node --check certificate.js && node --check settings.js && node --check public/app.js && node --check public/training.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "google-auth-library": "^10.3.0",
+    "pdfkit": "^0.17.2",
+    "pg": "^8.16.3"
+  }
+}

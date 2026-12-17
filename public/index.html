@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101013">
+  <meta name="description" content="Welcome to OceanPearl. Sign in with Gmail or create your account with email verification.">
+  <title>OceanPearl</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="https://apis.google.com/js/api.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="OceanPearl home"><span class="brand-mark" aria-hidden="true"></span>OceanPearl</a>
+    <a class="admin-link" href="/admin">Admin dashboard <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main" class="site-layout" data-mode="signin">
+    <div class="glass-shade" aria-hidden="true"></div>
+    <aside class="cover" aria-labelledby="cover-heading">
+      <div class="cover-copy">
+        <span class="eyebrow">YOUR OCEANPEARL ACCOUNT</span>
+        <h1 id="cover-heading">HELLO,<br>FRIEND!</h1>
+        <p id="cover-description">A new beginning awaits. Create your account and join OceanPearl.</p>
+        <button id="cover-switch" class="button cover-button" type="button">Create account <span aria-hidden="true">→</span></button>
+      </div>
+    </aside>
+    <section id="panel" class="panel" aria-label="OceanPearl account" aria-busy="true"><p role="status">Loading OceanPearl…</p></section>
+  </main>
+  <footer class="site-footer"><span class="secure-mark" aria-hidden="true">◇</span> Your details. Your account. OceanPearl.</footer>
+  <noscript><p class="noscript">Enable JavaScript to use your OceanPearl account.</p></noscript>
+</body>
+</html>
